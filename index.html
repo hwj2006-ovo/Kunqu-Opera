@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>昆曲·非遗 | 百戏之祖，雅韵千年</title>
+    <!-- Bootstrap5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- 已删除错误的视频引入 -->
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">昆曲·非遗</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">首页</a></li>
+                    <li class="nav-item"><a class="nav-link" href="works.html">非遗作品</a></li>
+                    <li class="nav-item"><a class="nav-link" href="inheritor.html">传承人物</a></li>
+                    <li class="nav-item"><a class="nav-link" href="popularize.html">工艺科普</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">关于我们</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 轮播图 -->
+    <div id="kunquCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="https://k.sinaimg.cn/n/sinakd20240323s/550/w900h450/20240323/3b85-b177b7d9839533b3c17e0919527388e8.jpg/w700d1q75cms.jpg?by=cms_fixed_width" alt="昆曲舞台">
+                <div class="carousel-caption">
+                    <h1>百戏之祖，雅韵千年</h1>
+                    <p>人类非物质文化遗产 · 中国昆曲</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="https://gimg2.baidu.com/image_search/src=http%3A%2F%2Fss2.meipian.me%2Fusers%2F83168579%2F8843a63f4129456ca0733b70dad8d8f.jpeg%3Fmeipian-water%2Fbucket%2Fivwen%2Fkey%2FdXNlcnMvODMxNjg1NzkvODg0M2E2M2Y0MTI5NDU2Y2EwNzMzYjcwZGFkOGQ4ZjkuanBlZw%3D%3D%2Fnickname%2F5Li5%2Fuserid%2FODMxNjg1Nzk%3D%2Fsign%2F4f2e8c7b7b4150ba69ab79da1174e70d%257cimageView%2F2%2Fw%2F750%2Finterlace%2F0%2Fq%2F80&refer=http%3A%2F%2Fss2.meipian.me&app=2002&size=f9999,10000&q=a80&n=0&g=0n&fmt=auto?sec=1782377864&t=0ecc7a1a94c87f9337c9c4a228a989e6" alt="昆曲戏服">
+                <div class="carousel-caption">
+                    <h1>水磨调婉转，六百年风雅</h1>
+                    <p>一曲昆曲，半部江南</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#kunquCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#kunquCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    <!-- ===================== 视频区域（带历史介绍小字） ===================== -->
+    <div class="container mt-4">
+        <!-- 视频上方引导文字（贴合昆曲历史 + 点击播放提示） -->
+        <div class="text-center mb-3">
+            <small class="text-secondary fw-light">📜 点击播放 · 纵览昆曲六百年历史传承与文化风华</small>
+        </div>
+
+        <video 
+            id="kunquVideo"
+            class="w-100 rounded shadow-lg" 
+            loop
+            controls
+        >
+            <!-- 只改了这一行！其他完全没动！ -->
+            <source src="video/kunqu.mp4" type="video/mp4">
+            您的浏览器不支持视频播放
+        </video>
+    </div>
+    <!-- ====================================================================== -->
+
+    <!-- 简介区块 -->
+    <div class="container mt-5 pt-4">
+        <h2 class="section-title">昆曲 · 非遗简介</h2>
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <p class="text-center fs-5">昆曲，原名“昆山腔”，发源于元末明初苏州昆山，距今已有600余年历史，是中国最古老的戏曲声腔之一，被誉为“百戏之祖”。2001年被联合国教科文组织列为**首批人类口述和非物质遗产代表作**。昆曲以水磨调婉转细腻、表演程式精致、文辞典雅优美著称，承载着江南文脉与中华传统美学。</p>
+                <div class="text-center mt-3">
+                    <button class="expand-btn">展开完整介绍</button>
+                    <div class="expand-content mt-3 p-4 bg-white rounded shadow-sm">
+                        <p>昆曲的唱腔讲究“水磨调”，节奏舒缓、字正腔圆，咬字、吐音、行腔皆有严格规范；表演融合唱、念、做、打，身段、水袖、眼神、步法自成体系；服饰妆容精致考究，纹样、色彩皆贴合角色身份；剧目多取材于传奇、杂剧，经典剧目有《牡丹亭》《长生殿》《桃花扇》《西厢记》等。</p>
+                        <p>六百年间，昆曲历经兴衰，从民间俗乐到宫廷雅乐，再到濒临失传，如今在一代代传承人的坚守下重焕生机，成为中华传统文化对外展示的重要名片。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 快速入口 -->
+        <h2 class="section-title mt-5">探索昆曲之美</h2>
+        <div class="row g-4">
+            <div class="col-md-3 col-sm-6">
+                <div class="card text-center">
+                    <img src="https://gimg2.baidu.com/image_search/src=http%3A%2F%2Fimg.alicdn.com%2Fimgextra%2Fi3%2F2251059038%2FO1CN01WzIeXj2GdSYM3D4lk_%21%212251059038.jpg&refer=http%3A%2F%2Fimg.alicdn.com&app=2002&size=f9999,10000&q=a80&n=0&g=0n&fmt=auto?sec=1782378494&t=4578bdc7ed61079322d3c6a16753f919" class="card-img-top" alt="昆曲作品">
+                    <div class="card-body">
+                        <h5 class="card-title">经典作品</h5>
+                        <p class="card-text">赏析传世剧目，感受昆曲故事魅力</p>
+                        <a href="works.html" class="btn btn-outline-dark">前往查看</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6">
+                <div class="card text-center">
+                    <img src="https://pic.rmb.bdstatic.com/23925f70b6865b918c4979b29aed8afb.jpg@h_1280" class="card-img-top" alt="昆曲传承人">
+                    <div class="card-body">
+                        <h5 class="card-title">传承人物</h5>
+                        <p class="card-text">聆听匠人坚守，传承非遗文脉</p>
+                        <a href="inheritor.html" class="btn btn-outline-dark">前往查看</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6">
+                <div class="card text-center">
+                    <img src="https://img2.baidu.com/it/u=830326754,1456658322&fm=253&fmt=auto&app=138&f=JPEG?w=500&h=707" class="card-img-top" alt="昆曲科普">
+                    <div class="card-body">
+                        <h5 class="card-title">工艺科普</h5>
+                        <p class="card-text">解锁昆曲唱腔、服饰、身段奥秘</p>
+                        <a href="popularize.html" class="btn btn-outline-dark">前往查看</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 col-sm-6">
+                <div class="card text-center">
+                    <img src="https://ts1.tc.mm.bing.net/th/id/R-C.34ad748c8c9312adfc6bf08d42967c7e?rik=jRFI%2Fw%2FpiWS9Ow&riu=http%3a%2F%2Fimg.mp.itc.cn%2Fupload%2F20170603%2Fe2d753abce784f2eb2ac8808c407eddf_th.jpg&ehk=T1e0L3RwAF1cOoXS14fWq2zURkAHaxOEa%2bUURkKvKdk%3d&risl=&pid=ImgRaw&r=0" class="card-img-top" alt="关于我们">
+                    <div class="card-body">
+                        <h5 class="card-title">关于我们</h5>
+                        <p class="card-text">守护非遗，传播昆曲文化</p>
+                        <a href="about.html" class="btn btn-outline-dark">前往查看</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 在线留言 -->
+    <div class="container">
+        <div class="form-box">
+            <h2 class="text-center mb-4">在线留言 | 共话昆曲传承</h2>
+            <form id="messageForm">
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <label class="form-label">姓名</label>
+                        <input type="text" id="name" class="form-control" placeholder="请输入姓名">
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label">联系电话</label>
+                        <input type="tel" id="phone" class="form-control" placeholder="请输入手机号">
+                    </div>
+                </div>
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <label class="form-label">电子邮箱</label>
+                        <input type="email" class="form-control" placeholder="请输入邮箱">
+                    </div>
+                    <div class="col-md-6">
+                        <label class="form-label">留言主题</label>
+                        <select class="form-select">
+                            <option>昆曲文化交流</option>
+                            <option>非遗传承建议</option>
+                            <option>合作咨询</option>
+                            <option>其他</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">留言内容</label>
+                    <textarea class="form-control" rows="4" placeholder="写下您对昆曲的感受与建议..."></textarea>
+                </div>
+                <div class="d-flex gap-3 justify-content-center">
+                    <button type="submit" class="btn btn-submit px-4">提交留言</button>
+                    <button type="reset" class="btn btn-reset px-4">清空重置</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <footer>
+        <div class="container">
+            <p>©2026 昆曲非遗文化传承 | 百戏之祖，雅韵千年</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // 自动播放视频（带声音，浏览器允许的写法）
+        document.addEventListener('DOMContentLoaded', function(){
+            let video = document.getElementById('kunquVideo');
+            video.play().catch(err => {});
+        });
+    </script>
+    <script src="main.js"></script>
+</body>
+</html>
